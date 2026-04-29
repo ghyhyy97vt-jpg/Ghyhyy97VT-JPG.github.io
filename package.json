@@ -1,0 +1,27 @@
+{
+  "name": "hospital-system",
+  "version": "1.0.0",
+  "description": "医院养老管理系统",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "docx": "^9.6.1",
+    "express": "^4.22.1",
+    "mammoth": "^1.12.0",
+    "multer": "^1.4.5-lts.1",
+    "sql.js": "^1.14.1",
+    "uuid": "^9.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "hospital",
+    "management",
+    "elderly-care"
+  ],
+  "author": "",
+  "license": "ISC"
+}
